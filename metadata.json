@@ -1,0 +1,6 @@
+{
+  "name": "OTC Candles Backend",
+  "description": "Backend independiente en Python y Flask para entregar velas OTC en memoria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
